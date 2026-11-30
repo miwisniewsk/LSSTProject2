@@ -256,3 +256,11 @@ Just in case, this is an instruction: github.com/git-lfs/git-lfs/blob/main/docs/
 cigale_fake_lsst - folder with a run composed of fake lsst data only
 
 comparison.ipynb - comparing mass, SFR and Attenuation from this run and previous run with wide range of spectrum
+
+30.11
+
+DP2_cutout_at_position.ipynb - edited code from krzysiek to extract cutouts, calculate fluxes and compare them to catalog values
+
+cutouts_dp2 - folder with cutouts of most massive galaxies from the sample
+
+photometry_pipeline.ipynb - added a cell for calculating flux for the specific cutouts in r band

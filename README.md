@@ -285,3 +285,8 @@ Todo:
 * run notebook with this catalog on RSP
 * compare our flux with predicted flux
 
+11.12
+
+Doing my todo list, I changes aperture radius to 4 pixels = 0.8 arcsec -> 1.6 arcsec diameter
+Catalog files needed to be deleted - they are too big even for git lfs
+

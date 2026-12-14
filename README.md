@@ -290,3 +290,9 @@ Todo:
 Doing my todo list, I changes aperture radius to 4 pixels = 0.8 arcsec -> 1.6 arcsec diameter
 Catalog files needed to be deleted - they are too big even for git lfs
 
+14.12
+
+Running code in RSP for 50 galaxies, noticing discrepencies, downloading files for JWST. 
+To do:
+* running jwst code
+* doing photometry on jwst with const aperture and running pipeline with this data instead of catalog

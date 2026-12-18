@@ -296,3 +296,15 @@ Running code in RSP for 50 galaxies, noticing discrepencies, downloading files f
 To do:
 * running jwst code
 * doing photometry on jwst with const aperture and running pipeline with this data instead of catalog
+
+18.12
+
+cat.ipynb - generates targets files
+target{x}.csv - file that constains x galaxies with mass above 10**10, not in order. Columns are name(id), ra, dec.
+
+The rest is Krzysiek code meant to be run on RSP:
+    * LSST_JWST_HST_psf_matched_photometry.ipynb - notebook that takes ra and dec and it analyses different images of an object with these coordinates
+    * djs_cutouts.py - file with some funcions, used by the notebook
+    * batch_photometry.py - python script meant to take ra and dec from the targets file and pass it to the notebook
+
+I tried to run it on RSP and failed, but the notebook itself worked I just had a problem with a script
